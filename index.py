@@ -161,4 +161,3 @@ async def setup(request: Request, key: str = ""):
 @app.get("/")
 async def home():
     return {"status": "ishlayapti"}
-  
